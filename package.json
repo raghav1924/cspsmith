@@ -1,0 +1,35 @@
+{
+  "name": "cspsmith",
+  "version": "1.0.0",
+  "description": "Developer-first Content Security Policy (CSP) & Security Headers Linter, XSS Bypass Simulator & Nonce Hardener with Embedded Bento Grid Studio",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "cspsmith": "bin/cspsmith.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "studio": "npm run build && node dist/cli.js studio"
+  },
+  "keywords": [
+    "csp",
+    "content-security-policy",
+    "security-headers",
+    "xss",
+    "clickjacking",
+    "appsec",
+    "typescript",
+    "devtools"
+  ],
+  "author": "Jatin Sharma <raghavjatin245@gmail.com> (https://jatinsh.netlify.app/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
